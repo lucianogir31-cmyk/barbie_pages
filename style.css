@@ -1,0 +1,184 @@
+/* --- CONFIGURACIÓN GENERAL (Temática DOOM) --- */
+body {
+    background-color: #0b0c10;
+    color: #c5c6c7;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Contenedor principal estilo tarjeta */
+.caja1 {
+    background-color: #1f2833;
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 30px;
+    box-shadow: 0 4px 20px rgba(255, 0, 0, 0.15);
+    border: 1px solid #333;
+}
+
+/* Título estilo retro-gaming */
+.doom-title {
+    color: #f52525;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+    letter-spacing: 2px;
+}
+
+/* Líneas divisorias rojas */
+.doom-hr {
+    border-top: 2px solid #f52525;
+    opacity: 0.7;
+    margin: 40px 0;
+}
+
+/* Encabezados de sección */
+.section-header {
+    color: #ffffff;
+    border-left: 5px solid #f52525;
+    padding-left: 15px;
+    margin-bottom: 20px;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 1.5rem;
+}
+
+/* --- ESTILOS DEL ÍNDICE / NAVEGACIÓN --- */
+.indice {
+    background-color: #0b0c10;
+    padding: 15px 20px;
+    border-radius: 8px;
+    border: 1px solid #f52525;
+}
+.indice h4 {
+    color: #f52525;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+.indice a {
+    color: #46a29f;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+.indice a:hover {
+    color: #f52525;
+}
+
+/* --- ESTRUCTURA CRÍTICA DEL CARRUSEL --- */
+/* --- CONFIGURACIÓN OPTIMIZADA DEL CARRUSEL --- */
+.carousel-container {
+    position: relative;
+    width: 100%;
+    max-width: 850px; /* Ancho máximo ideal para pantallas */
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 10px;
+    border: 3px solid #f52525; /* Borde rojo temático DOOM */
+    box-shadow: 0 8px 24px rgba(245, 37, 37, 0.25);
+    background-color: #0b0c10; /* Fondo negro para rellenar espacios vacíos si la imagen es vertical */
+}
+
+.carousel-track {
+    display: flex;
+    width: 100%;
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.carousel-slide {
+    min-width: 100%;
+    box-sizing: border-box;
+}
+
+.carousel-slide img {
+    width: 100%;
+    height: 450px; /* Altura unificada para todas las diapositivas */
+    object-fit: contain; /* Ajusta la imagen entera dentro del cuadro sin recortar nada importante */
+    background-color: #000; /* Fondo negro de apoyo */
+    display: block;
+}
+
+/* Indicadores (Puntitos del carrusel) */
+.indicator {
+    width: 12px;
+    height: 12px;
+    background-color: #555;
+    border-radius: 50%;
+    display: inline-block;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.indicator.active, .indicator:hover {
+    background-color: #f52525;
+    transform: scale(1.2);
+}
+
+/* --- DETALLES DE CONTENIDO --- */
+/* Bloque de cita de viabilidad */
+.blockquote-doom {
+    background-color: #0b0c10;
+    border-top: 1px solid #f0ecec;
+    border-bottom: 1px solid #333;
+    border-right: 1px solid #333;
+    border-left: 5px solid #28a745; /* Verde para indicar viabilidad positiva */
+    padding: 20px;
+    font-style: italic;
+    color: #e5e5e5;
+}
+
+/* Tarjetas de productos desarrollados */
+.bg-card {
+    background-color: #0b0c10 !important;
+    transition: transform 0.3s ease;
+}
+.bg-card:hover {
+    transform: translateY(-5px); /* Efecto flotante al pasar el mouse */
+}
+
+/* Listas personalizadas */
+.custom-list {
+    list-style: none;
+    padding-left: 0;
+}
+.custom-list li {
+    margin-bottom: 10px;
+    position: relative;
+    padding-left: 20px;
+}
+.custom-list li::before {
+    content: "⚡";
+    position: absolute;
+    left: 0;
+    color: #f52525;
+}
+#productos .section-header {
+    color: #ffffff; /* Puedes cambiar el color del título principal de la sección aquí */
+}
+
+/* 2. Fondo de las tarjetas de los productos */
+.bg-card {
+    background-color: #0b0c10 !important;
+    transition: transform 0.3s ease;
+}
+.bg-card:hover {
+    transform: translateY(-5px);
+}
+
+/* 3. Color de los títulos internos de cada producto (Ej: "1. Entorno de Ejecución...") */
+.bg-card .card-title {
+    color: #f52525 !important; /* <--- CAMBIA ESTE COLOR para el título de las tarjetas */
+}
+
+/* 4. Color de la descripción / textos largos de cada producto */
+.bg-card .card-text {
+    color: #c5c6c7 !important; /* <--- CAMBIA ESTE COLOR para los textos de los párrafos */
+}
+
+/* 5. Color de las palabras importantes resaltadas con la etiqueta <strong> */
+.bg-card .card-text strong {
+    color: #ffffff !important; /* <--- CAMBIA ESTE COLOR para las palabras clave (como .JAR) */
+}
+
+/* 6. Color de los emojis decorativos al lado de los títulos */
+.bg-card .fs-3 {
+    filter: drop-shadow(0px 0px 2px rgba(255,255,255,0.2)); /* Opcional: añade brillo si quieres */
+}
